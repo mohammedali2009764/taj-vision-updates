@@ -1,2 +1,6 @@
-# taj-vision-updates
-TAJ VISION — installer and automatic update files only (no source code, no company data)
+# TAJ VISION — update files
+
+This repository only hosts signed update files for the TAJ VISION desktop app (no source code, no company data).
+
+- `latest.json` — the version the app checks for
+- `files/` — signed update installers
