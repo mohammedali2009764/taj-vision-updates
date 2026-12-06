@@ -1,11 +1,11 @@
 {
-    "version":  "1.1.0",
-    "notes":  "النسخة الجديدة فيها:\n• صفحة الفروع والمحافظات: كل فرع يدز ملف بمبيعاته، والمركز يفتحه ويقارن الفروع ببعض.\n• التحديث التلقائي: البرنامج يخبرك لما تطلع نسخة جديدة ويتحدث بكبسة وحدة، وبياناتك تبقى مثل ما هي.\n• تحسين الرسوم البيانية وأمانها.\n• الواجهة تشتغل على الهاتف بشكل مرتب.",
-    "pub_date":  "2026-12-06T19:47:25Z",
+    "version":  "1.1.2",
+    "notes":  "النسخة الجديدة فيها:\n• افتتاحية سينمائية جديدة: الشعار الأصلي للشركة يدور نحو الشاشة وهو ينرسم، وتطلع عليه إضاءة ولمعة وقت الاكتمال.\n• حرف «ن» بالشعار صار مطابق للأصل بالضبط.\n• شاشة دخول جديدة أوضح وأسرع، وتشتغل زين على الهاتف، والشعار بيها يلمع كل شوية.\n• أصوات هادئة للبرنامج، وتكدر تكتمها من زر السماعة فوق أو من الإعدادات.\n• تكدر تعيد عرض الافتتاحية من شاشة الدخول أو من الإعدادات.",
+    "pub_date":  "2026-12-06T21:37:47Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUVG4zVjYwakZZNy91WUZna1RRTHUydDB5MXcwVW5KSnAzRTFDZDJwYW1YTnNNNVdFMEZrV3dlNThHWDd4MldtVlVRYTMxZlFJQjZROVo5eFN2b29KbmlzKzJ6UHRvYUFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTg2NDQ1CWZpbGU6VEFKIFZJU0lPTl8xLjEuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4xLjAKQzFoMnlCY0JJQmtGQ0Q5WmZpUEM4L2tPN3R2OHFIT200R0hRdEVHY2JKTHBGSlV5RlJFMTJMNUMzdjVmTlNSdHc4SWtLeWwvVE9WVTJvMkp0Y3RTQmc9PQo=",
-                                             "url":  "https://raw.githubusercontent.com/mohammedali2009764/taj-vision-updates/main/files/TAJ_VISION_Update_v1.1.0_x64.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUVG4zVjYwakZZNzVia3FHbEc5SEZKOG9ReWFlcEYrR2g3QzdTdFRVUHliNnFtTU5PZ1Y0bUd0bUdlazJsV1EvK2hsWTVOUU1yZmh1b0JQUEVwNER2Uk1sb3B3U1pZR1FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTkzMDYxCWZpbGU6VEFKIFZJU0lPTl8xLjEuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4xLjIKa0Z2NWtPRGdhVS9MYjZvYitML1YvcnF0dXA4SVlKbU0zRlJjYWNPMTlYbklGbEo3UEJ4T0R3TkN5aktrWlJvRnNsWDl0TlVpdEUvbWw2Rkt6UjQyQXc9PQo=",
+                                             "url":  "https://raw.githubusercontent.com/mohammedali2009764/taj-vision-updates/main/files/TAJ_VISION_Update_v1.1.2_x64.exe"
                                          }
                   }
 }
