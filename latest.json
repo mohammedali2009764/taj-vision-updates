@@ -1,11 +1,11 @@
 {
-    "version":  "1.1.2",
-    "notes":  "النسخة الجديدة فيها:\n• افتتاحية سينمائية جديدة: الشعار الأصلي للشركة يدور نحو الشاشة وهو ينرسم، وتطلع عليه إضاءة ولمعة وقت الاكتمال.\n• حرف «ن» بالشعار صار مطابق للأصل بالضبط.\n• شاشة دخول جديدة أوضح وأسرع، وتشتغل زين على الهاتف، والشعار بيها يلمع كل شوية.\n• أصوات هادئة للبرنامج، وتكدر تكتمها من زر السماعة فوق أو من الإعدادات.\n• تكدر تعيد عرض الافتتاحية من شاشة الدخول أو من الإعدادات.",
-    "pub_date":  "2026-12-06T21:37:47Z",
+    "version":  "1.2.0",
+    "notes":  "النسخة الجديدة فيها:\n• قسم جديد «مخازن الشركة العامة»: يقرأ ملفات الإكسل للمخزون والمبيعات ويفصل رقم البطاقة والباركود واسم المادة والعدد. الخانة الصفراء = أقل من 5 قطع، البيضاء = أكثر من 5، وإذا ماكو ألوان يقرأ العدد، وإذا ماكو عدد يعرض الكلمة (مثل NEW)، وإلا يحسبها صفر.\n• يتعرف على عمود المبيعات بكل تسمياته (مبيع، مستهلك، مبيوع، نافذ، خارج، الصادر…).\n• الكيبلات صارت معزولة وتنحسب بالمتر، وما تدخل بترتيب الأكثر مبيعاً بالقطعة.\n• حذف ماركة أو صنف بالكامل، وإعادة التسمية، وزر «تراجع» (و Ctrl+Z) لأي تغيير.\n• أي نافذة تشتغل عليها وتضغط برّاها ما تنغلق: تنزل تحت كغيمة وترجع بضغطة.\n• تصدير إكسل مرتب من اليمين لليسار وبرسوم بيانية واضحة، و PDF وطباعة — وشعار الشركة الرسمي بأعلى كل نموذج.\n• إشعارات وإعلانات: المالك يتحكم بيها ويمنح صلاحية البث لمن يريد، والمستخدمين يكدرون يرسلون طلبات للمالك (مثل: صدّرلي إكسل مبيعات شيمكا).\n• الشعار الرسمي للشركة صار مستخدم بكل مكان بالتطبيق.",
+    "pub_date":  "2026-12-12T21:16:54Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUVG4zVjYwakZZNzVia3FHbEc5SEZKOG9ReWFlcEYrR2g3QzdTdFRVUHliNnFtTU5PZ1Y0bUd0bUdlazJsV1EvK2hsWTVOUU1yZmh1b0JQUEVwNER2Uk1sb3B3U1pZR1FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTkzMDYxCWZpbGU6VEFKIFZJU0lPTl8xLjEuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4xLjIKa0Z2NWtPRGdhVS9MYjZvYitML1YvcnF0dXA4SVlKbU0zRlJjYWNPMTlYbklGbEo3UEJ4T0R3TkN5aktrWlJvRnNsWDl0TlVpdEUvbWw2Rkt6UjQyQXc9PQo=",
-                                             "url":  "https://raw.githubusercontent.com/mohammedali2009764/taj-vision-updates/main/files/TAJ_VISION_Update_v1.1.2_x64.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUVG4zVjYwakZZNzlSUVJLc0RrcnlnVFp6amN6dS9nZ2hpV2o1TjJnTEFOb0NZaSsxZG9FYXo5bFNYcUJldU1HNVVaY1RmTDA5NkpDZEFyUG5XTVR3UENGN09pVnQ0eEFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTEwMjEzCWZpbGU6VEFKIFZJU0lPTl8xLjIuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4yLjAKNlJPZlFLNDRtV1h0VmpmdkUvdzBYZS91eWpGaGNUMHdVaytuZGVtZDlJTHljc2dLejVMREhZUENJbUtkRU1kQzNXV1VnQlhKWmZXOVdwUHhnQlpjREE9PQo=",
+                                             "url":  "https://raw.githubusercontent.com/mohammedali2009764/taj-vision-updates/main/files/TAJ_VISION_Update_v1.2.0_x64.exe"
                                          }
                   }
 }
