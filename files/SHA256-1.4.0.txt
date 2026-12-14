@@ -1,0 +1,1 @@
+33649d0358e5ad001b9f90d87c65e1acaf8e6a73fdeb27d9d2ac7c5981ac08d3  files/TAJ_VISION_Update_v1.4.0_x64.exe
