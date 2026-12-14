@@ -1,11 +1,11 @@
 {
-    "version":  "1.2.0",
-    "notes":  "النسخة الجديدة فيها:\n• قسم جديد «مخازن الشركة العامة»: يقرأ ملفات الإكسل للمخزون والمبيعات ويفصل رقم البطاقة والباركود واسم المادة والعدد. الخانة الصفراء = أقل من 5 قطع، البيضاء = أكثر من 5، وإذا ماكو ألوان يقرأ العدد، وإذا ماكو عدد يعرض الكلمة (مثل NEW)، وإلا يحسبها صفر.\n• يتعرف على عمود المبيعات بكل تسمياته (مبيع، مستهلك، مبيوع، نافذ، خارج، الصادر…).\n• الكيبلات صارت معزولة وتنحسب بالمتر، وما تدخل بترتيب الأكثر مبيعاً بالقطعة.\n• حذف ماركة أو صنف بالكامل، وإعادة التسمية، وزر «تراجع» (و Ctrl+Z) لأي تغيير.\n• أي نافذة تشتغل عليها وتضغط برّاها ما تنغلق: تنزل تحت كغيمة وترجع بضغطة.\n• تصدير إكسل مرتب من اليمين لليسار وبرسوم بيانية واضحة، و PDF وطباعة — وشعار الشركة الرسمي بأعلى كل نموذج.\n• إشعارات وإعلانات: المالك يتحكم بيها ويمنح صلاحية البث لمن يريد، والمستخدمين يكدرون يرسلون طلبات للمالك (مثل: صدّرلي إكسل مبيعات شيمكا).\n• الشعار الرسمي للشركة صار مستخدم بكل مكان بالتطبيق.",
-    "pub_date":  "2026-12-12T21:16:54Z",
-    "platforms":  {
-                      "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUVG4zVjYwakZZNzlSUVJLc0RrcnlnVFp6amN6dS9nZ2hpV2o1TjJnTEFOb0NZaSsxZG9FYXo5bFNYcUJldU1HNVVaY1RmTDA5NkpDZEFyUG5XTVR3UENGN09pVnQ0eEFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTEwMjEzCWZpbGU6VEFKIFZJU0lPTl8xLjIuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4yLjAKNlJPZlFLNDRtV1h0VmpmdkUvdzBYZS91eWpGaGNUMHdVaytuZGVtZDlJTHljc2dLejVMREhZUENJbUtkRU1kQzNXV1VnQlhKWmZXOVdwUHhnQlpjREE9PQo=",
-                                             "url":  "https://raw.githubusercontent.com/mohammedali2009764/taj-vision-updates/main/files/TAJ_VISION_Update_v1.2.0_x64.exe"
-                                         }
-                  }
+  "version": "1.3.0",
+  "notes": "النسخة الجديدة فيها:\n• تصليح مهم بقسم المخازن: الخانة البيضاء صارت «أكثر من 5» وما تنحسب صفر بعد. وإذا الرصيد مكتوب بالملف يظهر الرقم نفسه. ملفاتك المستوردة قبل تتصلح وحدها.\n• من تبويب «الملفات» تكدر تحدد لكل ملف شنو معنى الخانة البيضاء الفارغة: أكثر من 5 أو صفر.\n• الإشعارات صارت بتصميم جديد: لوحة جانبية كاملة، رجوع، فلاتر، وكل إشعار ينفتح لوحده.\n• «فحص التطبيق»: زر واحد يفحص البرنامج والبيانات والتصدير وكل الصفحات، ويعطيك تقرير كامل تنسخه.\n• واجهة جديدة بالكامل بألوان الشعار، انتقالات سينمائية بين الصفحات، وافتتاحية وأصوات جديدة.\n• الكلام صار يصغر وحده حتى يبقى داخل إطاره.",
+  "pub_date": "2026-12-14T15:23:37Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUVG4zVjYwakZZNzFZZ1ZNaVUra211bkZOV2ZsSmlGczJyUk0xRmIyNXBFODJxb3J0djA2S3ZMZzJPdG5qQ0hjR2dwRFJVYmdGMERDSFBLMUV3MnJzNlkvUjRrN3Uxc3dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjYxODE2CWZpbGU6VEFKIFZJU0lPTl8xLjMuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4zLjAKdVZlL1hMVUNjWEN0WDlQUk02YjVzaEttRldjakluUkxFNk9iYWlkOGFGMGFoci9YMitsRm9Bcm92aW1McThXck5vTUZLSXNGMHVYUDVsRlo5a1AzQ1E9PQo=",
+      "url": "https://raw.githubusercontent.com/mohammedali2009764/taj-vision-updates/main/files/TAJ_VISION_Update_v1.3.0_x64.exe"
+    }
+  }
 }
